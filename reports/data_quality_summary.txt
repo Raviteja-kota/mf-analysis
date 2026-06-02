@@ -1,0 +1,18 @@
+DATA QUALITY SUMMARY – Day 1
+==================================================
+
+1. AMFI Code Validation
+   • fund_master codes    : 40
+   • nav_history codes    : 40
+   • Missing in nav_history : 0
+   • Extra in nav_history   : 0
+
+2. Anomalies Across All CSVs
+  ⚠  fund_performance.csv: 'max_drawdown_pct' contains 40 negative value(s)
+  ⚠  sip_returns.csv: 'yoy_growth_pct' has 12 nulls (25.0%)
+
+3. Recommendations
+   • Investigate any missing AMFI codes before analysis.
+   • Convert object columns that are numerically typed.
+   • Address null values via imputation or exclusion as appropriate.
+   • Remove or flag fully duplicate rows.
