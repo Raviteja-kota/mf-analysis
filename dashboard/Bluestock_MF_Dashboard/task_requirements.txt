@@ -1,0 +1,8 @@
+Historical VaR (95%) — 5th percentile of daily return distribution. CVaR = mean of returns below VaR threshold. Compute for all 40 schemes.
+Rolling 90-day Sharpe — returns.rolling(90).mean() / returns.rolling(90).std() × √252. Plot over time for 5 key funds.
+Investor cohort analysis — group by first transaction year. Compute avg SIP amount, total invested, and top fund preference per cohort.
+SIP continuity analysis — for investors with 6+ SIP transactions, compute avg gap between dates. Flag investors with gap > 35 days as "at-risk".
+Simple fund recommender — input: risk appetite (Low / Moderate / High). Output: top 3 funds by Sharpe ratio within matching risk_grade. Print recommendation table.
+Sector HHI concentration — Herfindahl-Hirschman Index = Σ(weight_i²) per fund. High HHI = concentrated portfolio. Compare across all equity funds.
+Write 5 advanced insights in Jupyter Markdown — which funds have highest VaR, which investor cohorts invest most, SIP continuity rate, etc.
+Deliverables: Advanced_Analytics.ipynb, var_cvar_report.csv, recommender.py, rolling_sharpe_chart.png
